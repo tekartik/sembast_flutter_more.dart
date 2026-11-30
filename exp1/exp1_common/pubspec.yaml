@@ -1,0 +1,29 @@
+name: sembast_exp1_common
+description: The todo store of the sembast exp1 app (two stores, finders and a transaction), one implementation for every sembast factory.
+publish_to: none
+version: 0.1.0
+
+environment:
+  sdk: ^3.13.0
+
+dependencies:
+  sembast: ">=3.10.1"
+  # The store to implement (its pure Dart library todo_store.dart).
+  tekartik_flutter_todo_scenario_app:
+    git:
+      url: https://github.com/tekartik/app_build.dart
+      path: packages/flutter_todo_scenario_app
+
+dev_dependencies:
+  lints: ">=6.1.0"
+  path: ">=1.9.1"
+  # The tests of a todo store.
+  tekartik_flutter_todo_scenario:
+    git:
+      url: https://github.com/tekartik/app_build.dart
+      path: packages/flutter_todo_scenario
+  tekartik_lints:
+    git:
+      url: https://github.com/tekartik/common.dart
+      path: packages/lints
+  test: ">=1.31.0"

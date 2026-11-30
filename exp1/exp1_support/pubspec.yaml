@@ -1,0 +1,24 @@
+name: sembast_exp1_support
+description: Scenario tool of the sembast exp1 app, its variants (one per sembast implementation) on the shared todo scenarios.
+publish_to: none
+version: 0.1.0
+
+environment:
+  sdk: ^3.13.0
+
+dependencies:
+  dev_build: ">=1.1.9"
+  path: ">=1.9.1"
+  # The scenarios and their command line.
+  tekartik_flutter_todo_scenario:
+    git:
+      url: https://github.com/tekartik/app_build.dart
+      path: packages/flutter_todo_scenario
+
+dev_dependencies:
+  lints: ">=6.1.0"
+  tekartik_lints:
+    git:
+      url: https://github.com/tekartik/common.dart
+      path: packages/lints
+  test: ">=1.31.0"
